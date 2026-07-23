@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サイトマップ｜三島・沼津の住まいのノート</title>
+<meta name="description" content="「三島・沼津の住まいのノート」のサイトマップ。全ページ・記事一覧をご覧いただけます。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zero-ownd.vercel.app/sitemap.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="三島・沼津の住まいのノート">
+<meta property="og:title" content="サイトマップ｜三島・沼津の住まいのノート">
+<meta property="og:url" content="https://zero-ownd.vercel.app/sitemap.html">
+<meta property="og:image" content="https://zero-ownd.vercel.app/assets/img/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">住</span>
+      <span class="brand__text">
+        <span class="brand__name">住まいのノート</span>
+        <span class="brand__tag">三島・沼津エリアの住まい情報</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <div class="gnav">
+        <a href="index.html">ホーム</a>
+        <a href="articles.html">記事一覧</a>
+        <a href="articles.html?category=buy">家を買う</a>
+        <a href="articles.html?category=build">建てる</a>
+        <a href="articles.html?category=area">エリアガイド</a>
+        <a href="about.html">運営会社</a>
+        <a class="header-cta" href="contact.html">無料相談</a>
+      </div>
+    </nav>
+    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+<div class="page-head">
+  <div class="container"><h1>サイトマップ</h1></div>
+</div>
+<nav class="breadcrumb" aria-label="パンくず">
+  <div class="container narrow"><ol><li><a href="index.html">ホーム</a></li><li>サイトマップ</li></ol></div>
+</nav>
+
+<section class="doc">
+  <div class="container narrow">
+    <h2>主要ページ</h2>
+    <ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="articles.html">記事一覧</a></li>
+      <li><a href="about.html">運営会社</a></li>
+      <li><a href="contact.html">お問い合わせ・無料相談</a></li>
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+    </ul>
+
+    <h2>カテゴリー</h2>
+    <ul id="sm-categories"></ul>
+
+    <h2>エリア</h2>
+    <ul id="sm-areas"></ul>
+
+    <h2>記事一覧</h2>
+    <ul id="sm-articles"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand">
+        <span class="brand__mark">住</span>
+        <span class="brand__text">
+          <span class="brand__name">住まいのノート</span>
+          <span class="brand__tag">三島・沼津エリアの住まい情報</span>
+        </span>
+      </div>
+      <p>三島・沼津エリアで暮らす・住み替える・家を建てる方に向けて、地域に根ざした住まいの情報をお届けするオウンドメディアです。</p>
+    </div>
+    <div class="footer-col">
+      <h4>コンテンツ</h4>
+      <ul>
+        <li><a href="articles.html?category=buy">家を買う</a></li>
+        <li><a href="articles.html?category=build">注文住宅・新築</a></li>
+        <li><a href="articles.html?category=reno">中古・リノベ</a></li>
+        <li><a href="articles.html?category=loan">住宅ローン・お金</a></li>
+        <li><a href="articles.html?category=life">住み替え・暮らし</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>エリア</h4>
+      <ul>
+        <li><a href="articles.html?area=mishima">三島市</a></li>
+        <li><a href="articles.html?area=numazu">沼津市</a></li>
+        <li><a href="articles.html?area=nagaizumi">長泉町</a></li>
+        <li><a href="articles.html?area=kannami">函南町</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>サイト情報</h4>
+      <ul>
+        <li><a href="about.html">運営会社</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+        <li><a href="sitemap.html">サイトマップ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> 三島・沼津の住まいのノート</span>
+    <span>Powered by ゼロ企画</span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/pages.js"></script>
+<script>
+  (function(){
+    var c = document.getElementById("sm-categories");
+    if (c) c.innerHTML = Object.entries(window.CATEGORIES).map(function(e){
+      return '<li><a href="articles.html?category='+e[0]+'">'+e[1].icon+' '+e[1].name+'</a></li>';
+    }).join("");
+    var a = document.getElementById("sm-areas");
+    if (a) a.innerHTML = Object.entries(window.AREAS).map(function(e){
+      return '<li><a href="articles.html?area='+e[0]+'">📍 '+e[1]+'</a></li>';
+    }).join("");
+    var art = document.getElementById("sm-articles");
+    if (art) art.innerHTML = window.ARTICLES.slice().sort(function(x,y){return y.date.localeCompare(x.date);}).map(function(it){
+      return '<li><a href="article.html?id='+encodeURIComponent(it.id)+'">'+it.title+'</a></li>';
+    }).join("");
+  })();
+</script>
+</body>
+</html>

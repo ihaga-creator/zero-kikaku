@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>記事一覧｜三島・沼津の住まいのノート</title>
+<meta name="description" content="三島・沼津エリアの住まい・不動産に役立つ記事一覧。家を買う・建てる・住み替える、住宅ローン、エリアガイドなどカテゴリー・エリア・タグから探せます。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zero-ownd.vercel.app/articles.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="三島・沼津の住まいのノート">
+<meta property="og:title" content="記事一覧｜三島・沼津の住まいのノート">
+<meta property="og:description" content="三島・沼津エリアの住まい・不動産に役立つ記事一覧。">
+<meta property="og:url" content="https://zero-ownd.vercel.app/articles.html">
+<meta property="og:image" content="https://zero-ownd.vercel.app/assets/img/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand__mark">住</span>
+      <span class="brand__text">
+        <span class="brand__name">住まいのノート</span>
+        <span class="brand__tag">三島・沼津エリアの住まい情報</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="メインナビゲーション">
+      <div class="gnav">
+        <a href="index.html">ホーム</a>
+        <a href="articles.html">記事一覧</a>
+        <a href="articles.html?category=buy">家を買う</a>
+        <a href="articles.html?category=build">建てる</a>
+        <a href="articles.html?category=area">エリアガイド</a>
+        <a href="about.html">運営会社</a>
+        <a class="header-cta" href="contact.html">無料相談</a>
+      </div>
+    </nav>
+    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+<div class="page-head" id="list-head">
+  <div class="container">
+    <h1 id="list-title">記事一覧</h1>
+    <p id="list-lead">三島・沼津の住まいに役立つ記事をお届けします。</p>
+  </div>
+</div>
+
+<nav class="breadcrumb" aria-label="パンくず">
+  <div class="container"><ol><li><a href="index.html">ホーム</a></li><li>記事一覧</li></ol></div>
+</nav>
+
+<section class="section">
+  <div class="container list-layout">
+    <div>
+      <div class="filterbar">
+        <a class="filterbar__chip" data-category="" href="articles.html">すべて</a>
+        <a class="filterbar__chip" data-category="buy" href="articles.html?category=buy">家を買う</a>
+        <a class="filterbar__chip" data-category="build" href="articles.html?category=build">注文住宅</a>
+        <a class="filterbar__chip" data-category="reno" href="articles.html?category=reno">中古・リノベ</a>
+        <a class="filterbar__chip" data-category="loan" href="articles.html?category=loan">ローン・お金</a>
+        <a class="filterbar__chip" data-category="area" href="articles.html?category=area">エリアガイド</a>
+        <a class="filterbar__chip" data-category="life" href="articles.html?category=life">住み替え・暮らし</a>
+      </div>
+      <div id="list-grid" class="card-grid"></div>
+      <div id="list-pager" class="pager"></div>
+    </div>
+
+    <aside>
+      <div class="sidebar-card">
+        <h3>キーワード検索</h3>
+        <form class="search-box" data-search>
+          <input type="search" placeholder="例：新幹線通勤、平屋" aria-label="キーワード検索">
+          <button type="submit" aria-label="検索">🔍</button>
+        </form>
+      </div>
+      <div class="sidebar-card">
+        <h3>カテゴリー</h3>
+        <ul class="sidebar-list" id="sb-categories"></ul>
+      </div>
+      <div class="sidebar-card">
+        <h3>エリアから探す</h3>
+        <ul class="sidebar-list" id="sb-areas"></ul>
+      </div>
+      <div class="sidebar-card">
+        <h3>タグ</h3>
+        <div class="sidebar-tags" id="sb-tags"></div>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="brand">
+        <span class="brand__mark">住</span>
+        <span class="brand__text">
+          <span class="brand__name">住まいのノート</span>
+          <span class="brand__tag">三島・沼津エリアの住まい情報</span>
+        </span>
+      </div>
+      <p>三島・沼津エリアで暮らす・住み替える・家を建てる方に向けて、地域に根ざした住まいの情報をお届けするオウンドメディアです。</p>
+    </div>
+    <div class="footer-col">
+      <h4>コンテンツ</h4>
+      <ul>
+        <li><a href="articles.html?category=buy">家を買う</a></li>
+        <li><a href="articles.html?category=build">注文住宅・新築</a></li>
+        <li><a href="articles.html?category=reno">中古・リノベ</a></li>
+        <li><a href="articles.html?category=loan">住宅ローン・お金</a></li>
+        <li><a href="articles.html?category=life">住み替え・暮らし</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>エリア</h4>
+      <ul>
+        <li><a href="articles.html?area=mishima">三島市</a></li>
+        <li><a href="articles.html?area=numazu">沼津市</a></li>
+        <li><a href="articles.html?area=nagaizumi">長泉町</a></li>
+        <li><a href="articles.html?area=kannami">函南町</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>サイト情報</h4>
+      <ul>
+        <li><a href="about.html">運営会社</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+        <li><a href="privacy.html">プライバシーポリシー</a></li>
+        <li><a href="sitemap.html">サイトマップ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> 三島・沼津の住まいのノート</span>
+    <span>Powered by ゼロ企画</span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+# 三島・沼津の住まいのノート
+
+> 静岡県東部・三島市・沼津市エリアで「家を買う・建てる・住み替える」人のための住まい情報オウンドメディア。新幹線通勤、エリアガイド、住宅ローン、中古リノベーションなど、地域に根ざした住まいの知識をやさしく解説します。運営：ゼロ企画。
+
+## 主要ページ
+- [ホーム](https://zero-ownd.vercel.app/index.html): サイトの入口。注目記事・新着記事・エリアデータ・住み替えた人の声。
+- [記事一覧](https://zero-ownd.vercel.app/articles.html): カテゴリー・エリア・タグ・キーワードで記事を検索。
+- [運営会社](https://zero-ownd.vercel.app/about.html): 運営会社ゼロ企画の紹介と方針。
+- [お問い合わせ・無料相談](https://zero-ownd.vercel.app/contact.html): 住まいの無料相談フォーム。
+
+## カテゴリー
+- 家を買う（物件購入）
+- 注文住宅・新築
+- 中古・リノベーション
+- 住宅ローン・お金
+- エリアガイド（三島・沼津）
+- 住み替え・暮らし
+
+## 対応エリア
+- 三島市 / 沼津市 / 長泉町 / 函南町（静岡県東部・駿東エリア）
+
+## 記事
+- [新幹線通勤で叶える、三島暮らし](https://zero-ownd.vercel.app/article.html?id=shinkansen-commute)
+- [三島市エリアガイド](https://zero-ownd.vercel.app/article.html?id=mishima-area-guide)
+- [沼津で暮らすという選択](https://zero-ownd.vercel.app/article.html?id=numazu-port-life)
+- [はじめての住宅ローン](https://zero-ownd.vercel.app/article.html?id=housing-loan-basics)
+- [中古住宅＋リノベで理想の暮らし](https://zero-ownd.vercel.app/article.html?id=chuko-reno-check)
+- [人気の平屋を三島・沼津で建てる](https://zero-ownd.vercel.app/article.html?id=chumon-hiraya)
+- [住まい選びとハザードマップ](https://zero-ownd.vercel.app/article.html?id=hazard-map-guide)
+- [二世帯住宅という選択肢](https://zero-ownd.vercel.app/article.html?id=nisyotai-house)
+- [内見デビュー完全ガイド](https://zero-ownd.vercel.app/article.html?id=first-viewing)
+
+## 備考
+- 記事本文・会社情報・監修者・写真はサンプルです（本番公開前に差し替え）。
+- 本番ドメイン確定後は各ファイル内の `zero-ownd.vercel.app` を置き換えてください。
